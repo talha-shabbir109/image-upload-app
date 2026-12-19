@@ -41,3 +41,11 @@ yarn-error.log*
 next-env.d.ts
 node_modules
 test.sh
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
